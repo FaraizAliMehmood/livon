@@ -1,4 +1,4 @@
-package com.livon
+package com.galaxy.supply.tech.livy
 
 import com.facebook.react.ReactActivity
 import com.facebook.react.ReactActivityDelegate

@@ -1,4 +1,4 @@
-package com.livon
+package com.galaxy.supply.tech.livy
 
 import android.app.Application
 import com.facebook.react.PackageList

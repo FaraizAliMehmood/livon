@@ -28,14 +28,35 @@
 	<true/>
 	<key>NSAppTransportSecurity</key>
 	<dict>
-	  <!-- Do not change NSAllowsArbitraryLoads to true, or you will risk app rejection! -->
 		<key>NSAllowsArbitraryLoads</key>
 		<false/>
 		<key>NSAllowsLocalNetworking</key>
 		<true/>
+		<key>NSExceptionDomains</key>
+		<dict>
+			<key>169.40.15.53</key>
+			<dict>
+				<key>NSExceptionAllowsInsecureHTTPLoads</key>
+				<true/>
+				<key>NSIncludesSubdomains</key>
+				<true/>
+			</dict>
+		</dict>
 	</dict>
 	<key>NSLocationWhenInUseUsageDescription</key>
 	<string></string>
+	<key>NSCameraUsageDescription</key>
+	<string>Livon needs camera access to take profile photos and for live video.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Livon needs photo library access so you can choose a profile picture.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Livon needs microphone access for audio rooms and live streaming.</string>
+	<key>NSUserNotificationsUsageDescription</key>
+	<string>Livon sends notifications for live streams, messages, and friend activity.</string>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>remote-notification</string>
+	</array>
 	<key>UILaunchStoryboardName</key>
 	<string>LaunchScreen</string>
 	<key>UIRequiredDeviceCapabilities</key>

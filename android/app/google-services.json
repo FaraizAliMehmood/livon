@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "983653541740",
+    "project_id": "livon-ccd80",
+    "storage_bucket": "livon-ccd80.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:983653541740:android:55ea30d33391207d0e3549",
+        "android_client_info": {
+          "package_name": "com.galaxy.supply.tech.livy"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAkTBXCERY1cVCBnt3NgmzKq1domldBaNk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -45,8 +45,12 @@ bundle install
 Then, and every time you update your native dependencies, run:
 
 ```sh
-bundle exec pod install
+cd ios && bundle exec pod install && cd ..
 ```
+
+### iOS path with spaces (React-Core-prebuilt error)
+
+If `pod install` fails with `bad component` or `React-Core-prebuilt ... Missing required attribute source`, the project’s `Podfile` disables prebuilt binaries so CocoaPods builds React Native from source (paths like `.../Live Streaming/...` break `file://` URLs in Ruby). For faster installs you can also move the repo to a folder path **without spaces** and remove the `RCT_USE_PREBUILT_RNCORE` / `RCT_USE_RN_DEP` lines from `ios/Podfile`.
 
 For more information, please visit [CocoaPods Getting Started guide](https://guides.cocoapods.org/using/getting-started.html).
 
